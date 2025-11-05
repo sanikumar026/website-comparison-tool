@@ -1,0 +1,45 @@
+/* global.css */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to bottom right, #f3f4f6, #e2e8f0); /* soft gradient */
+  color: #333;
+}
+
+
+h1, h2, h3, h4 {
+  color: #222;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+* {
+  transition: all 0.3s ease-in-out;
+  box-sizing: border-box;
+}
+
+button {
+  cursor: pointer;
+}
+.app-container {
+  max-width: 800px;
+  margin: 2rem auto;
+  background-color: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+/* Button base style */
+button {
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  font-weight: 500;
+  border-radius: 8px;
+}
+
+/* Hover effect */
+button:hover {
+  transform: scale(1.05);
+  background-color: #0d6efd; /* Bootstrap blue */
+  color: white;
+}

@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/website-comparison-tool/static/css/main.ab144bf2.css",
+    "main.js": "/website-comparison-tool/static/js/main.3870798b.js",
+    "static/js/977.41d71c4d.chunk.js": "/website-comparison-tool/static/js/977.41d71c4d.chunk.js",
+    "static/js/732.da6aa126.chunk.js": "/website-comparison-tool/static/js/732.da6aa126.chunk.js",
+    "index.html": "/website-comparison-tool/index.html",
+    "main.ab144bf2.css.map": "/website-comparison-tool/static/css/main.ab144bf2.css.map",
+    "main.3870798b.js.map": "/website-comparison-tool/static/js/main.3870798b.js.map",
+    "977.41d71c4d.chunk.js.map": "/website-comparison-tool/static/js/977.41d71c4d.chunk.js.map",
+    "732.da6aa126.chunk.js.map": "/website-comparison-tool/static/js/732.da6aa126.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ab144bf2.css",
+    "static/js/main.3870798b.js"
+  ]
+}
